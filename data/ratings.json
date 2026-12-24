@@ -1,0 +1,26 @@
+{
+  "u001": {
+    "_note": "Beginner, guard-heavy game",
+    "i001": 5, "i002": 3, "i007": 4, "i016": 5, "i017": 4, "i024": 4, "i003": 2, "i019": 2
+  },
+  "u002": {
+    "_note": "Wrestler transitioning to BJJ, top-control focused",
+    "i002": 5, "i003": 5, "i019": 5, "i020": 4, "i022": 4, "i023": 3, "i009": 4, "i004": 4
+  },
+  "u003": {
+    "_note": "Guard-player, submission hunter",
+    "i001": 4, "i008": 5, "i012": 5, "i007": 4, "i018": 4, "i021": 3, "i016": 3
+  },
+  "u004": {
+    "_note": "Leglock/lower-body specialist",
+    "i014": 5, "i006": 3, "i005": 4, "i021": 4, "i020": 3, "i019": 2
+  },
+  "u005": {
+    "_note": "Fundamentals-focused white belt",
+    "i001": 4, "i002": 4, "i003": 4, "i007": 3, "i009": 3, "i016": 3, "i024": 5, "i015": 3
+  },
+  "u006": {
+    "_note": "Back-attack / choke specialist",
+    "i004": 5, "i009": 5, "i006": 4, "i011": 4, "i013": 3, "i010": 3
+  }
+}
