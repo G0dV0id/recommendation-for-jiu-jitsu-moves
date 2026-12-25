@@ -8,6 +8,10 @@ I wanted to understand recommendation systems from the mechanics up: how user pr
 
 The project uses a small hand-curated dataset so the algorithms and their intermediate results are inspectable. It is a learning and experimentation project, not a production recommender.
 
+## Project status
+
+The exploratory prototype is implemented: the dashboard exposes user-based and item-based collaborative filtering, content-based ranking, and a hybrid approach. Evaluation is currently limited to user-based rating prediction on this small dataset, so the results should not be treated as evidence of general recommendation quality.
+
 ## Explore the dashboard
 
 Start the application with:
